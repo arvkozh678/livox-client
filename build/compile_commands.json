@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/user/dev/projects/mid360_client/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++   -g -std=gnu++17 -o CMakeFiles/mid360_client.dir/main.cpp.o -c /home/user/dev/projects/mid360_client/main.cpp",
+  "file": "/home/user/dev/projects/mid360_client/main.cpp"
+}
+]

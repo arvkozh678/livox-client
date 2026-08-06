@@ -1,0 +1,1 @@
+/usr/bin/aarch64-linux-gnu-g++ -g CMakeFiles/mid360_client.dir/main.cpp.o -o mid360_client   -L/usr/local/lib  -Wl,-rpath,/usr/local/lib -llivox_lidar_sdk_shared -lpthread 

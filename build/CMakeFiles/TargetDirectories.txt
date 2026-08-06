@@ -1,0 +1,3 @@
+/home/user/dev/projects/mid360_client/build/CMakeFiles/mid360_client.dir
+/home/user/dev/projects/mid360_client/build/CMakeFiles/edit_cache.dir
+/home/user/dev/projects/mid360_client/build/CMakeFiles/rebuild_cache.dir
